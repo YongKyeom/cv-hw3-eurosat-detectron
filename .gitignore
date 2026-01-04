@@ -21,6 +21,10 @@ data/SCENE-15/
 data/balloon/
 data/paired_images/
 
+# 결과물/보고서
+result/
+*_report.pdf
+
 # Markdown 문서 (단, README.md는 추적)
 *.md
 !README.md
