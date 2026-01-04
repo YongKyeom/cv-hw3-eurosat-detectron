@@ -15,6 +15,12 @@
 *.tmp
 .src/logs/*
 
+# 데이터셋
+data/EuroSAT/
+data/SCENE-15/
+data/balloon/
+data/paired_images/
+
 # Markdown 문서 (단, README.md는 추적)
 *.md
 !README.md
